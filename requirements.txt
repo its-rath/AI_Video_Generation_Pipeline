@@ -1,0 +1,6 @@
+google-generativeai    # To talk to Gemini AI for script generation
+edge-tts               # Free text-to-speech (Microsoft Edge voices)
+moviepy                # Python video editing library (uses FFmpeg internally)
+requests               # To call Pexels API for stock videos
+python-dotenv          # To load API keys from .env file
+Pillow                 # Image processing for thumbnails

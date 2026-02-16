@@ -1,0 +1,6 @@
+# Add .env to .gitignore so your API keys don't get uploaded to GitHub
+.env
+.venv/
+__pycache__/
+output/
+*.pyc
